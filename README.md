@@ -7,7 +7,7 @@ A Flutter-based mobile app that guides users through a synchronized yoga session
 📦 **[Download APK – v1.0.0](https://github.com/SwarupFutane/modular_yogasession_app/releases/download/v1.0.0/app-release.zip)**
 
 ## 🎥 Demo Video
-▶️ [Watch Demo on YouTube](https://drive.google.com/file/d/1CSoT5yLofBhPhTUATjfZVHneU0869Hgz/view?usp=sharing)
+▶️ [Watch Demo ](https://drive.google.com/file/d/1CSoT5yLofBhPhTUATjfZVHneU0869Hgz/view?usp=sharing)
 
 ## 📱 Features
 

@@ -3,6 +3,11 @@
 A Flutter-based mobile app that guides users through a synchronized yoga session using pose metadata (images, audio, duration) from a JSON file — simulating the experience of our smart yoga mat platform.
 
 ---
+## 📲 Download the App
+📦 **[Download APK – v1.0.0](https://github.com/SwarupFutane/modular_yogasession_app/releases/download/v1.0.0/app-release.zip)**
+
+## 🎥 Demo Video
+▶️ [Watch Demo on YouTube](https://drive.google.com/file/d/1CSoT5yLofBhPhTUATjfZVHneU0869Hgz/view?usp=sharing)
 
 ## 📱 Features
 
